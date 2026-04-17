@@ -4,7 +4,7 @@
 In this lab, I used Wireshark to capture and analyze ICMP traffic and observe how MAC addresses can change as packets travel across different networks.
 
 
-** Commands I found helpful **
+**Commands I found helpful**
 
 * ping (ip address)
 * ipconfig /all
