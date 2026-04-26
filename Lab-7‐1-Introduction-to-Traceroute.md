@@ -3,7 +3,7 @@
 
 In this lab, I used Wireshark to capture and analyze a traceroute to see how packets pass through routers one by one to reach the destination. 
 
-**Useful Commands** 
+**Commands I Found Helpful** 
 traceroute (ip address)
 
 **Question 1**
