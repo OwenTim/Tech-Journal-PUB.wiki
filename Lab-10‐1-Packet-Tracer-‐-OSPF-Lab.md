@@ -3,7 +3,7 @@
 
 In this lab, I configured OSPF on the routers in the Packet Tracer starter file and observed how it automatically locates the best path between routers using cost.
 
-**Commands I found Helpful 
+**Commands I found Helpful**
 * router ospf 1 
 * network
 * show ip ospf, neighbor
@@ -12,6 +12,7 @@ In this lab, I configured OSPF on the routers in the Packet Tracer starter file 
 
 
 **OSPF NEIGHBORS**
+
 <img width="654" height="127" alt="Screenshot 2026-04-30 010341" src="https://github.com/user-attachments/assets/a3cfa9de-5d6d-424c-b92e-63f15c1c0989" />
 <img width="664" height="148" alt="Screenshot 2026-04-30 010425" src="https://github.com/user-attachments/assets/52303191-b2a7-49bb-a74a-9c7b0221a792" />
 <img width="656" height="96" alt="Screenshot 2026-04-30 010500" src="https://github.com/user-attachments/assets/c1daa67a-637f-41b7-810b-10b560847f97" />
