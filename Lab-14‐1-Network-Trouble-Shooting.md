@@ -60,6 +60,7 @@ Once again, the follow-the-path approach would have worked more efficiently. her
 
 
 **Challenge 5**
+<img width="653" height="259" alt="Screenshot 2026-04-30 084524" src="https://github.com/user-attachments/assets/7212a850-760f-4542-b2ce-537c633416ef" />
 
 **Troubleshooting Approach**
 * Spot the Differences
